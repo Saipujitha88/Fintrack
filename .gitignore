@@ -122,7 +122,8 @@ celerybeat.pid
 # Environment files - ABSOLUTELY NO ENV FILES
 .env*
 *.env*
-env.*
+/env.*
+!alembic/env.py
 *.env
 .env.local
 .env.development
